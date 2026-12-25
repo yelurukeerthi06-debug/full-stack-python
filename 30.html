@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>30</title>
+        <style>
+            * {
+                 box-sizing: border-box;
+                 margin: 0;
+                padding: 0;
+             }
+            .con{
+                display:grid;
+                grid-template-areas:
+                     "header header"
+                      "sidebar main"
+                      "footer footer";
+                grid-template-columns: 1fr 4fr;
+                grid-template-rows: 1fr auto;
+                gap:10px;
+                min-height: 100vh;
+            }
+            .header{
+                grid-area: grid;
+            }
+            .main{
+                grid-area: main;
+            }
+            .aside{
+                grid-area: sidebar;
+            }
+            .footer{
+                grid-area: footer;
+            }
+        </style>
+        <body>
+            <div class="con">
+                <header>Header</header>
+                <main>Main</main>
+                <article>Article</article>
+                <section>Section</section>
+                <aside>Aside</aside>
+                <footer>Footer</footer>
+                
+            </div>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,16 @@
+.nav{
+    dispaly:flex;
+    align-items:centre;
+    justify-content:centre;
+    background-color:dark;
+    padding:15px;
+}
+.navbar a{
+color:white;
+text-decoration:none;
+padding:10px 15px;
+}
+.navbar a:hover{
+background-color: #555;       
+border-radius: 5px;
+}
