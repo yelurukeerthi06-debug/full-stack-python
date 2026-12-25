@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+    </head>
+    <body>
+        <form>
+            <h1>Student Registration Form</h1>
+            <fieldset>
+                <legend style="color: red;">Personal Information </legend><br><br>
+                <label>StudentName*:</label> 
+                <input type="text"  name="studentName" ><br><br>
+                <label>StudentPassword*:</label>
+                <input type="password" name="studentPassword" ><br><br>
+                <label>RollNumber*:</label>
+                <input type="text" name="RollNumber" ><br><br>
+                <h3>Gender:</h3>
+                <label>Male</label>
+                <input type="radio" name="gender" value="male"><br><br>
+                <label>female</label>
+                <input type="radio"  name="gender" value="female"><br><br>
+                <label>Date of Birth:</label>
+                <input type="date">    
+            </fieldset>
+            <fieldset>
+                 <legend style="color:chartreuse">Personal Interest ></legend>
+                 <label>Email</label>
+                 <input type="email" name="email"><br><br>
+                 <label>Mobile Number</label>
+                 <input type="number" name="Mobile Number"><br><br>
+                 <h3>Hobbies:</h3>
+                 <input type="checkbox" name="hobbies" value="Sleeping">Sleeping<br><br>
+                 <input type="checkbox" name="hobbies" value="Eating">Eating<br><br>
+                 <input type="checkbox" name="hobbies" value="Roaming">Roaming<br><br>
+                 <input type="checkbox" name="hobbies" value="Chatting">Chatting<br><br>
+                 <input type="checkbox" name="hobbies" value="Reels Scrolling">Reels Scrolling<br><br>
+                 <label>Branch:</label>   
+                    <select name="select">
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                        <option value="MECH">MECH</option>
+                        <option value="CIVIL">CIVIL</option>
+                    </select><br><br>
+                    <label>Skill Set Multiple:</label>
+                    <select name="select" multiple>
+                        <option value="C">C</option>
+                        <option value="C++">C++</option>
+                        <option value="Java">Java</option>
+                        <option value="Python">Python</option>
+                        <option value="HTML">HTML</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend style="color: orange;">Astrology ></legend>
+                    <label>Your lucky time:</label>
+                    <input type="time" name="luckyTime"><br><br>
+                    <label>Your lucky Week:</label>
+                    <input type="week" name="luckyWeek"><br><br>
+                    <label>Your lucky Month:</label>
+                    <input type="month" name="luckyMonth"><br><br>      
+                    <label>Your lucky Date Time:</label>
+                    <input type="datetime-local" name="luckyDateTime"><br><br>
+                    <label>Your lucky color:</label>
+                    <input type="color" name="luckyColor"><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend style="color: rgb(98, 95, 129);">Documents Upload </legend>
+                    <label>Upload your Resume:</label>
+                    <input type="file" name="resume"><br><br>
+                    <label>Upload your Photo:</label>   
+                    <input type="file" name="photo"><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend style="color: purple;">Comments </legend>
+                    <h4>Your Comments About Ratna Sir...</h4>
+                    <textarea name="comments" rows="4" cols="50"></textarea><br><br>
+                </fieldset>
+                    <input type="Register" value="Register">
+                    <input type="Reset" value="Reset">
+                
+            </form>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vegetable Market</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .veg {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .child {
+            background-color: #444;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 20px;
+        }
+
+        .pic {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            background-color: lightgray;
+            padding: 15px;
+        }
+
+        .pic img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .con {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .one, .two, .three, .four {
+            background-color: white;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+            padding: 10px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .con img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        button {
+            background-color: gray;
+            color: white;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        @media(max-width: 800px) {
+            .con {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 500px) {
+            .con {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="veg">
+
+        <h2>Vegetable Market</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
+
+    <!-- Banner -->
+    <div class="child">
+
+        <h1>Fresh Vegetable Market</h1>
+
+        <p>
+            Your one-stop shop for fresh and organic produces
+        </p>
+
+    </div>
+
+    <!-- Vegetable Images -->
+    <div class="pic">
+
+        <img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?w=300" alt="Vegetables">
+
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300" alt="Vegetables">
+
+        <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=300" alt="Vegetables">
+
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=300" alt="Vegetables">
+
+        <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=300" alt="Vegetables">
+
+    </div>
+
+    <!-- Products -->
+    <div class="con" id="products">
+
+        <div class="one">
+
+            <img src="https://images.unsplash.com/photo-1561523439-7a1c5c2f8e1b?w=500" alt="Ladyfinger">
+
+            <h2>Ladyfinger (Bendi)</h2>
+
+            <p>Price: ₹50/kg</p>
+
+            <p>
+                Ladyfinger is a healthy
+                vegetable rich in vitamins and fiber.
+            </p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="two">
+
+            <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500" alt="Tomato">
+
+            <h2>Tomato</h2>
+
+            <p>Price: ₹30/kg</p>
+
+            <p>
+                Tomatoes are juicy and perfect
+                for salads and curries.
+            </p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="three">
+
+            <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=500" alt="Beetroot">
+
+            <h2>Beetroot</h2>
+
+            <p>Price: ₹40/kg</p>
+
+            <p>
+                Beetroots are rich in iron and
+                essential nutrients.
+            </p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+        <div class="four">
+
+            <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Potato">
+
+            <h2>Potato</h2>
+
+            <p>Price: ₹50/kg</p>
+
+            <p>
+                Potatoes are delicious
+                root vegetables.
+            </p>
+
+            <button>Add to Cart</button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" style="background-color:gray; color:white; text-align:center; padding:15px;">
+
+        <p>Project by Ratan Sir</p>
+
+        <p>© 2024 All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
