@@ -1,9 +1,16 @@
-import { add, sub, mul, div } from './calculator.js';
+//main
+let marks=[85,45,90,70,60,95,25]
+console.log(marks);
+//map
+let updatedMarks = marks.map(mark => mark + 5);
 
-console.log("Addition:", add(10, 5));
+console.log(updatedMarks);
+//filter
+let passedStudents = marks.filter(mark => mark >= 60);
 
-console.log("Subtraction:", sub(10, 5));
+console.log(passedStudents);
 
-console.log("Multiplication:", mul(10, 5));
+//reduce
+let total = marks.reduce((sum, mark) => sum + mark, 0);
 
-console.log("Division:", div(10, 5));
+console.log(total);
