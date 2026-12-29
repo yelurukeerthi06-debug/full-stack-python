@@ -5,7 +5,6 @@ const student = {
 };
 
 const { name, marks } = student;
-
 console.log(name, marks);
 
 
@@ -14,7 +13,6 @@ const arr1 = [10, 20, 30];
 const arr2 = [40, 50, 60];
 
 const result = [...arr1, ...arr2];
-
 console.log(result);
 
 
@@ -25,7 +23,6 @@ const student1 = {
 };
 
 const copyStudent = { ...student1 };
-
 copyStudent.age = 22;
 
 console.log(student1);
@@ -40,7 +37,6 @@ const user = {
 };
 
 const city = user?.address?.city ?? "Unknown";
-
 console.log(city);
 
 
